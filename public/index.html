@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hi Juhee! 🦧</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-labelledby="page-title">
+        <div class="intro">
+          <h1 id="page-title">Hi Juhee! 🦧</h1>
+        </div>
+
+        <form class="submit-panel" id="reel-form">
+          <label for="reel-url">Video link</label>
+          <div class="input-row">
+            <input id="reel-url" name="url" type="url" placeholder="https://www.instagram.com/reel/..." autocomplete="off" required>
+            <button type="submit">
+              <span aria-hidden="true">+</span>
+              Add
+            </button>
+          </div>
+          <p class="form-note" id="form-note">Direct video files can be downloaded now. Instagram support requires an authorized provider.</p>
+        </form>
+
+        <section class="viewer" aria-label="Current video">
+          <div class="video-stage" id="video-stage">
+            <div class="empty-state">
+              <span class="empty-mark" aria-hidden="true"></span>
+              <p>Select a ready item to watch it here.</p>
+            </div>
+          </div>
+          <div class="selected-meta" id="selected-meta"></div>
+        </section>
+
+        <section class="queue-section" aria-labelledby="queue-title">
+          <div class="section-heading">
+            <h2 id="queue-title">Queue</h2>
+            <button class="ghost-button" id="refresh-button" type="button">Refresh</button>
+          </div>
+          <div class="queue" id="queue"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "reelview",
+  "version": "1.0.0",
+  "description": "A small backend-backed viewer for public reel-style video links.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "keywords": [
+    "reels",
+    "video",
+    "viewer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
