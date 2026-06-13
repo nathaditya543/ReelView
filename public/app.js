@@ -12,11 +12,11 @@ let selectedId = null;
 let pollTimer = null;
 
 const juheeNames = [
-  "Juhee Primate Connoisseuse 🦧",
-  "Juhee Orca Kibble 🐋",
-  "Juhee Da Goat 🐐",
-  "Juhee Da Teach 👩‍🏫",
-  "Juhee Da Boss 💁‍♀️"
+  "Hii, Juhee Primate Connoisseuse 🦧",
+  "Heylo, Juhee Orca Kibble 🐋",
+  "Waaaaasssssuup, Juhee Da Goat 🐐",
+  "Hi Hi, Juhee Da Teach 👩‍🏫",
+  "Ayo, Juhee Da Boss 💁‍♀️"
 ];
 
 function setRandomJuheeName() {
